@@ -7,3 +7,13 @@ Entre sus características están:
 * Establecer un conjunto de reglas de comunicación.  
 * Definir una semántica para las reglas de composición de elementos.
 * Permitir analizar los sistemas construidos
+
+Estilo arquitectónico basado en servicios 
+Estilo orientado a servicios 
+La arquitectura orientada a servicios es un estilo arquitectónico para la construcción de aplicaciones en base a servicios disponibles.
+
+Entre sus características están:
+
+* Su flexibilidad, debido a que permite la reutilización.
+* Su versatilidad, debido a que permite que los servicios puedan ser consumidos por clientes en aplicaciones de negocio externas.
+* Sus posibilidades, debido a que optimizan el trabajo con datos y su coordinación.  
