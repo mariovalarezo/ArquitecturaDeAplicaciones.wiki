@@ -14,6 +14,15 @@ La arquitectura orientada a servicios es un estilo arquitectónico para la const
 
 Entre sus características están:
 
+
 * Su flexibilidad, debido a que permite la reutilización.
 * Su versatilidad, debido a que permite que los servicios puedan ser consumidos por clientes en aplicaciones de negocio externas.
 * Sus posibilidades, debido a que optimizan el trabajo con datos y su coordinación.  
+
+## Microservicios 
+Los microservicios son estilo arquitectónico donde el software esta compuesto por pequeños servicios independientes que se comunican a través de API bien definidas. Las arquitecturas de microservicios hacen que las aplicaciones sean más fáciles de escalar y más rápidas de desarrollar.
+
+Entre sus características están:
+
+* Autónomos: Cada servicio en una arquitectura de microservicios se puede desarrollar, implementar, operar y escalar sin afectar el funcionamiento de otros servicios. Cualquier comunicación entre componentes ocurrirá mediante las API.
+* Especializados: Cada servicios estará diseñado par un con junto de capacidades y se enfocaran únicamente en resolver el problema especifico al cual fueron asignados. 
