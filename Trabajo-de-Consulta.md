@@ -8,7 +8,18 @@ Entre sus características están:
 * Definir una semántica para las reglas de composición de elementos.
 * Permitir analizar los sistemas construidos
 
-## Estilo arquitectónico basado en servicios 
+## Estilo arquitectónico basado en componentes
+Esta arquitectura se enfoca en la descomposición del diseño en componentes funcionales o lógicos que expongan interfaces de comunicación bien definidas. Esto provee un nivel de abstracción mayor que los principios de orientación por objetos y no se enfoca en asuntos específicos de los objetos como los protocolos de comunicación y la forma como se comparte el estado.
+
+Entre sus características están:
+
+• Es un estilo de diseño para aplicaciones compuestas de componentes individuales.
+
+• Pone énfasis en la descomposición del sistema en componentes lógicos o funcionales que tienen interfaces bien definidas.
+
+• Define una aproximación de diseño que usa componentes discretos, los que se comunican a través de interfaces que contienen métodos, eventos y propiedades.
+
+
 ## Estilo orientado a servicios 
 La arquitectura orientada a servicios es un estilo arquitectónico para la construcción de aplicaciones en base a servicios disponibles. Esta permite unir los objetivos de negocio con la infraestructura IT, alineando así las capacidades IT con las metas de la organización. 
 
